@@ -95,6 +95,7 @@ export const publications = [
       {
         label: "DOI",
         href: "https://doi.org/10.5270/esa-gnc-icatt-2026-046",
+        icon: "fa-solid fa-link",
       },
     ],
   },
@@ -117,6 +118,7 @@ export const publications = [
       {
         label: "DOI",
         href: "https://doi.org/10.1186/s40623-026-02484-x",
+        icon: "fa-solid fa-link",
       },
     ],
   },
@@ -146,6 +148,7 @@ export const publications = [
       {
         label: "DOI",
         href: "https://doi.org/10.1109/icuas65942.2025.11007827",
+        icon: "fa-solid fa-link",
       },
     ],
   },
@@ -174,6 +177,7 @@ export const publications = [
       {
         label: "DOI",
         href: "https://doi.org/10.1109/arith64983.2025.00013",
+        icon: "fa-solid fa-link",
       },
     ],
   },
