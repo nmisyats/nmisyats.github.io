@@ -15,8 +15,9 @@ export const biography = [
 ];
 
 export const interests = [
-  "Computer architecture",
   "Computer graphics",
-  "Differentiable physics",
-  "Robotics"
+  "Differentiable simulations",
+  "Machine learning",
+  "Computer architecture",
+  "Robotics",
 ];
