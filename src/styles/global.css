@@ -619,14 +619,6 @@ nav i
 
 /* Projects */
 
-#projects
-{
-    border-top: solid 2px;
-    border-image: linear-gradient(to left,rgb(215, 136, 209) 0%, rgba(117,195,205,1) 30%, rgba(255, 255, 255, 0) 80%) 30;
-    
-    /*border-top: dashed 2px black;*/
-}
-
 #projects-container
 {
     width: 100%;
