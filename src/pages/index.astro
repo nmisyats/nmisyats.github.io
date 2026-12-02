@@ -21,7 +21,7 @@ import { publications } from "../data/publications";
       <section id="about">
         <h2>About</h2>
         <div id="biography">
-          {biography.map((paragraph) => <p>{paragraph}</p>)}
+          {biography.map((paragraph) => <p set:html={paragraph} />)}
         </div>
 
         <div id="interests-education">
