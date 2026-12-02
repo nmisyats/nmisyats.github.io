@@ -104,8 +104,7 @@ main
     grid-column: 1 / span 1;
     margin: 0 0 0 auto;
 
-    border-top: solid 5px;
-    border-image: linear-gradient(90deg,rgba(167,26,158,1) 0%, rgba(117,195,205,1) 100%) 30;
+    border-top: solid 4px var(--links-text-color);
 }
 
 @media (min-width: 1101px) {
