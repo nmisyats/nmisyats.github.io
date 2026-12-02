@@ -1,3 +1,11 @@
+import wacv from "../assets/publications/wacv.webp";
+import swapper from "../assets/publications/swapper.webp";
+import ml4ps from "../assets/publications/ml4ps.webp";
+import astrograd from "../assets/publications/astrograd.webp";
+import eps from "../assets/publications/eps.webp";
+import icuas from "../assets/publications/icuas.webp";
+import arith from "../assets/publications/arith.webp";
+
 export const publications = [
   {
     title: "Spatiotemporal Reconstruction of Auroral Precipitations Using Neural Fields",
@@ -8,6 +16,8 @@ export const publications = [
       { name: "Satoshi Ikehata" },
     ],
     conference: "To appear at WACV 2027",
+    image: wacv,
+    alt: "Reconstructed auroral energy flux maps at three times, compared with G-ACT",
     links: [
       {
         label: "PDF",
@@ -26,6 +36,8 @@ export const publications = [
       { name: "Angeliki Kritikakou" },
     ],
     conference: "To appear at ASP-DAC 2027",
+    image: swapper,
+    alt: "Image of an elephant compressed with an approximate circuit, without and with SWAPPER",
     links: [
       {
         label: "PDF",
@@ -43,6 +55,8 @@ export const publications = [
       { name: "Satoshi Ikehata" },
     ],
     conference: "To appear at ML4PS Workshop 2026",
+    image: ml4ps,
+    alt: "Auroral electron energy spectra by magnetic latitude, data compared with flow samples",
     links: [
       {
         label: "PDF",
@@ -65,6 +79,8 @@ export const publications = [
       { name: "Lorenzo Capra" },
     ],
     conference: "ESA GNC & ICATT 2026",
+    image: astrograd,
+    alt: "Thousands of simulated satellites above Europe with the astrograd logo",
     links: [
       {
         label: "PDF",
@@ -90,6 +106,8 @@ export const publications = [
       { name: "Satoshi Ikehata" },
     ],
     conference: "Earth, Planets and Space 2026",
+    image: eps,
+    alt: "3D reconstruction of the electron density of an aurora",
     links: [
       {
         label: "GitHub",
@@ -112,6 +130,8 @@ export const publications = [
       { name: "Kostas Alexis" },
     ],
     conference: "ICUAS 2025",
+    image: icuas,
+    alt: "Trajectory of a multirotor avoiding obstacles in a point cloud of a hallway",
     links: [
       {
         label: "PDF",
@@ -143,6 +163,8 @@ export const publications = [
       { name: "Robert Sherrick" },
     ],
     conference: "ARITH 2025",
+    image: arith,
+    alt: "Histograms of weights, activations and gradients during ResNet-20 training",
     links: [
       {
         label: "PDF",

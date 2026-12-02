@@ -1,28 +1,42 @@
 ---
+import { Image } from "astro:assets";
 import Icon from "./Icon.astro";
 
 const { publication } = Astro.props;
 ---
 
 <div class="publication-entry">
-  <p>
-    <span class="pub-title">{publication.title}</span><br />
-    <span class="pub-authors">
+  {
+    publication.image && (
+      <Image
+        class="pub-img"
+        src={publication.image}
+        alt={publication.alt}
+        width={480}
+        loading="lazy"
+      />
+    )
+  }
+  <div class="pub-content">
+    <p>
+      <span class="pub-title">{publication.title}</span><br />
+      <span class="pub-authors">
+        {
+          publication.authors.map((author) => (
+            <span class:list={{ "pub-me-author": author.isMe }}>{author.name}</span>
+          ))
+        }
+      </span><br />
+      <span class="pub-conf">{publication.conference}</span>
+    </p>
+    <p class="pub-links">
       {
-        publication.authors.map((author) => (
-          <span class:list={{ "pub-me-author": author.isMe }}>{author.name}</span>
+        publication.links.map((link) => (
+          <a href={link.href}>
+            <Icon name={link.icon} /> {link.label}
+          </a>
         ))
       }
-    </span><br />
-    <span class="pub-conf">{publication.conference}</span>
-  </p>
-  <p class="pub-links">
-    {
-      publication.links.map((link) => (
-        <a href={link.href}>
-          <Icon name={link.icon} /> {link.label}
-        </a>
-      ))
-    }
-  </p>
+    </p>
+  </div>
 </div>

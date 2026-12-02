@@ -524,7 +524,10 @@ nav i
 
 .publication-entry
 {
-    margin-top: 0.5em;
+    display: flex;
+    align-items: center;
+    gap: 1em;
+    margin-top: 1em;
     border-left: solid;
     padding-left: 0.5em;
     border-color: rgb(210, 230, 239);
@@ -533,6 +536,40 @@ nav i
 .publication-entry p
 {
     margin-bottom: 0;
+}
+
+.pub-img
+{
+    flex: 0 0 auto;
+    width: 160px;
+    height: 110px;
+    object-fit: contain;
+}
+
+.pub-content
+{
+    min-width: 0;
+}
+
+.pub-content p:first-child
+{
+    margin-top: 0;
+}
+
+@media (max-width: 600px) {
+    .publication-entry
+    {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5em;
+    }
+
+    .pub-img
+    {
+        width: 100%;
+        max-width: 240px;
+        height: auto;
+    }
 }
 
 .pub-title
