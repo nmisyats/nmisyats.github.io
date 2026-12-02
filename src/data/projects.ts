@@ -16,7 +16,7 @@ export const projects = [
     descriptionHtml: "A 4kB demo implementing raymarching in a hexagonal tiling. Ranked 9th at Revision 2024.",
   },
   {
-    title: "Shader experiments",
+    title: "Shaders",
     href: "https://www.shadertoy.com/user/Krafpy/",
     image: "/imgs/shader_screenshot.png",
     alt: "Planet shader screenshot",
