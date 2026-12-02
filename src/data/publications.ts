@@ -1,5 +1,108 @@
 export const publications = [
   {
+    title: "Spatiotemporal Reconstruction of Auroral Precipitations Using Neural Fields",
+    authors: [
+      { name: "Nazar Misyats", isMe: true },
+      { name: "Mizuki Fukizawa" },
+      { name: "Yoshimasa Tanaka" },
+      { name: "Satoshi Ikehata" },
+    ],
+    conference: "To appear at WACV 2027",
+    links: [
+      {
+        label: "PDF",
+        href: "https://arxiv.org/pdf/2611.19757",
+        icon: "fa-solid fa-file-pdf",
+      },
+    ],
+  },
+  {
+    title: "SWAPPER: Dynamic Operand Swapping in Non-Commutative Approximate Circuits for Online Error Reduction",
+    authors: [
+      { name: "Marcello Traiola" },
+      { name: "Nazar Misyats", isMe: true },
+      { name: "Silviu-Ioan Filip" },
+      { name: "Remi Garcia" },
+      { name: "Angeliki Kritikakou" },
+    ],
+    conference: "To appear at ASP-DAC 2027",
+    links: [
+      {
+        label: "PDF",
+        href: "https://arxiv.org/pdf/2503.02608",
+        icon: "fa-solid fa-file-pdf",
+      },
+    ],
+  },
+  {
+    title: "A Conditional Normalizing Flow Prior for Auroral Electron Energy Spectra",
+    authors: [
+      { name: "Nazar Misyats", isMe: true },
+      { name: "Mizuki Fukizawa" },
+      { name: "Yoshimasa Tanaka" },
+      { name: "Satoshi Ikehata" },
+    ],
+    conference: "To appear at ML4PS Workshop 2026",
+    links: [
+      {
+        label: "PDF",
+        href: "https://arxiv.org/pdf/2611.40211",
+        icon: "fa-solid fa-file-pdf",
+      },
+      {
+        label: "GitHub",
+        href: "https://github.com/nmisyats/aurora-cnf",
+        icon: "fa-brands fa-github",
+      },
+    ],
+  },
+  {
+    title: "astrograd: A Modular, Differentiable Astrodynamics Library for Massively Parallel Simulations and Code Generation",
+    authors: [
+      { name: "Valentin Preda" },
+      { name: "Nazar Misyats", isMe: true },
+      { name: "Frederik Markus" },
+      { name: "Lorenzo Capra" },
+    ],
+    conference: "ESA GNC & ICATT 2026",
+    links: [
+      {
+        label: "PDF",
+        href: "https://www.esa-gnc.eu/papers-open/sevilla2026/046.pdf",
+        icon: "fa-solid fa-file-pdf",
+      },
+      {
+        label: "Project",
+        href: "https://astrograd.space-codev.org/astrograd/",
+        icon: "fa-solid fa-globe",
+      },
+      {
+        label: "DOI",
+        href: "https://doi.org/10.5270/esa-gnc-icatt-2026-046",
+      },
+    ],
+  },
+  {
+    title: "Fast and Scalable Reconstruction of Auroral Electron Flux Using Neural Implicit Functions",
+    authors: [
+      { name: "Nazar Misyats", isMe: true },
+      { name: "Yoshimasa Tanaka" },
+      { name: "Satoshi Ikehata" },
+    ],
+    conference: "Earth, Planets and Space 2026",
+    links: [
+      {
+        label: "GitHub",
+        href: "https://github.com/nmisyats/aurora",
+        icon: "fa-brands fa-github",
+      },
+      {
+        label: "DOI",
+        href: "https://doi.org/10.1186/s40623-026-02484-x",
+      },
+    ],
+  },
+  {
     title: "Embedded Safe Reactive Navigation for Multirotors Systems using Control Barrier Functions",
     authors: [
       { name: "Nazar Misyats", isMe: true },
@@ -37,7 +140,7 @@ export const publications = [
       { name: "Nazar Misyats", isMe: true },
       { name: "Nirvik Pande" },
       { name: "Victor Ravain" },
-      { name: "Robert Scherrick" },
+      { name: "Robert Sherrick" },
     ],
     conference: "ARITH 2025",
     links: [
