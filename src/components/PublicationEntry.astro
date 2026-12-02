@@ -3,6 +3,11 @@ import { Image } from "astro:assets";
 import Icon from "./Icon.astro";
 
 const { publication } = Astro.props;
+
+// The title links to the paper itself: the PDF if available, otherwise the DOI.
+const paperLink =
+  publication.links.find((link) => link.label === "PDF") ??
+  publication.links.find((link) => link.label === "DOI");
 ---
 
 <div class="publication-entry">
@@ -19,7 +24,9 @@ const { publication } = Astro.props;
   }
   <div class="pub-content">
     <p>
-      <span class="pub-title">{publication.title}</span><br />
+      <span class="pub-title">
+        {paperLink ? <a href={paperLink.href}>{publication.title}</a> : publication.title}
+      </span><br />
       <span class="pub-authors">
         {
           publication.authors.map((author) => (

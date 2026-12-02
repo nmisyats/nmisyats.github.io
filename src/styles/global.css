@@ -108,6 +108,14 @@ main
     border-image: linear-gradient(90deg,rgba(167,26,158,1) 0%, rgba(117,195,205,1) 100%) 30;
 }
 
+@media (min-width: 1101px) {
+    #profile
+    {
+        position: sticky;
+        top: 5em;
+    }
+}
+
 #aside-header
 {
     display: flex;
@@ -527,10 +535,13 @@ nav i
     display: flex;
     align-items: center;
     gap: 1em;
-    margin-top: 1em;
-    border-left: solid;
-    padding-left: 0.5em;
-    border-color: rgb(210, 230, 239);
+    padding: 0.8em 0;
+    border-bottom: solid 1px rgb(230, 230, 230);
+}
+
+.publication-entry:last-child
+{
+    border-bottom: none;
 }
 
 .publication-entry p
@@ -575,6 +586,16 @@ nav i
 .pub-title
 {
     font-weight: bold;
+}
+
+.pub-title a:link, .pub-title a:visited
+{
+    color: black;
+}
+
+.pub-title a:hover
+{
+    border-bottom: 1px solid black;
 }
 
 .pub-authors
@@ -705,4 +726,17 @@ nav i
     margin-bottom: 0.5em;
     color: var(--gray-text-color);
     font-size: 0.9em;
+}
+
+/* Footer */
+
+#footer
+{
+    margin: 3em 0 2em;
+    padding-top: 1em;
+    border-top: solid 1px rgb(230, 230, 230);
+    color: var(--gray-text-color);
+    font-size: 0.85em;
+    text-align: center;
+    text-wrap: balance;
 }

@@ -1,0 +1,11 @@
+---
+import { profile } from "../data/profile";
+
+// Evaluated at build time, i.e. on each deployment.
+const now = new Date();
+const updated = now.toLocaleDateString("en-US", { month: "long", year: "numeric" });
+---
+
+<footer id="footer">
+  &copy; {now.getFullYear()} {profile.name} &middot; Last updated {updated}
+</footer>

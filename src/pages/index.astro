@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import EducationEntry from "../components/EducationEntry.astro";
+import Footer from "../components/Footer.astro";
 import Nav from "../components/Nav.astro";
 import ProfileCard from "../components/ProfileCard.astro";
 import ProjectCard from "../components/ProjectCard.astro";
@@ -51,6 +52,8 @@ import { publications } from "../data/publications";
           {projects.map((project) => <ProjectCard project={project} />)}
         </div>
       </section>
+
+      <Footer />
     </main>
   </div>
 </BaseLayout>
