@@ -8,7 +8,7 @@ import arith from "../assets/publications/arith.webp";
 
 export const publications = [
   {
-    title: "Spatiotemporal Reconstruction of Auroral Precipitations Using Neural Fields",
+    title: "Spatiotemporal Reconstruction of Auroral Precipitations with Neural Fields",
     authors: [
       { name: "Nazar Misyats", isMe: true },
       { name: "Mizuki Fukizawa" },
