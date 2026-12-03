@@ -5,7 +5,7 @@ export const profile = {
     name: "The University of British Columbia",
     href: "https://www.ubc.ca/",
   },
-  cv: "/files/cv_nazar_misyats.pdf",
+  cv: "/files/nazar_misyats_resume.pdf",
   emailParts: ["bm1pc3lhdH", "MgW2F0XSBlY2Uu", "dWJjLmNh"],
 };
 
