@@ -16,6 +16,13 @@ export const projects = [
     descriptionHtml: "A 4kB demo implementing raymarching in a hexagonal tiling. Ranked 9th at Revision 2024.",
   },
   {
+    title: "MatMorpher",
+    href: "https://github.com/graphdeco/matmorpher",
+    image: "/imgs/matmorpher_screenshot.png",
+    alt: "MatMorpher intro screenshot",
+    descriptionHtml: 'Real-time tool for blending physically based materials, with brushes to paint where each one appears. Extends <a href="https://github.com/AlbanGauthier/Matmorpher">MatMorpher</a> from two to any number of materials, with improved roughness interpolation.',
+  },
+  {
     title: "Shaders",
     href: "https://www.shadertoy.com/user/Krafpy/",
     image: "/imgs/shader_screenshot.png",
