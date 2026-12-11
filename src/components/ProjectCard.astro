@@ -9,6 +9,7 @@ const { project } = Astro.props;
   </a>
   <article class="project-description">
     <h4 class="project-title">
+      {project.date && <span class="project-date">{project.date}</span>}
       <a href={project.href}>
         {project.italicTitle ? <span style="font-style: italic;">{project.title}</span> : project.title}
       </a>

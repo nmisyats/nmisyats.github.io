@@ -734,6 +734,17 @@ nav i
     margin-top: 0.7em;
 }
 
+/* Shown on the right of the title line; the title wraps around it */
+.project-date
+{
+    float: right;
+    margin-left: 0.5em;
+    color: var(--gray-text-color);
+    font-size: 0.85em;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
 .project-title a
 {
     text-decoration: none;

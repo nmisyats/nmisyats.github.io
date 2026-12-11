@@ -1,6 +1,7 @@
 export const projects = [
   {
     title: "Marbles",
+    date: "2026",
     italicTitle: true,
     href: "https://github.com/nmisyats/Marbles",
     image: "/imgs/marbles_screenshot.png",
@@ -9,6 +10,7 @@ export const projects = [
   },
   {
     title: "Island",
+    date: "2024",
     italicTitle: true,
     href: "https://github.com/nmisyats/Island",
     image: "/imgs/island_screenshot.png",
@@ -17,6 +19,7 @@ export const projects = [
   },
   {
     title: "MatMorpher",
+    date: "2023",
     href: "https://github.com/graphdeco/matmorpher",
     image: "/imgs/matmorpher_screenshot.png",
     alt: "MatMorpher intro screenshot",
@@ -24,6 +27,7 @@ export const projects = [
   },
   {
     title: "Shaders",
+    date: "Since 2020",
     href: "https://www.shadertoy.com/user/Krafpy/",
     image: "/imgs/shader_screenshot.png",
     alt: "Planet shader screenshot",
@@ -31,6 +35,7 @@ export const projects = [
   },
   {
     title: "Online calculator for multiple gravity assists trajectories",
+    date: "2021",
     href: "https://github.com/nmisyats/KSP-MGA-Planner",
     image: "https://raw.githubusercontent.com/Krafpy/KSP-MGA-Planner/master/imgs/example_trajectory_2.png",
     alt: "KSP MGA Planner Screenshot",
@@ -38,6 +43,7 @@ export const projects = [
   },
   {
     title: "Boids and marching cubes",
+    date: "2020",
     href: "https://github.com/nmisyats/Boids-and-Marching-Cubes",
     image: "/imgs/boids-marching-cubes.png",
     alt: "Boids in marching cubes terrain",
@@ -45,6 +51,7 @@ export const projects = [
   },
   {
     title: "x86 bootsector experiments",
+    date: "2020",
     href: "https://pastebin.com/u/Krafpy",
     image: "/imgs/bootsector_illustration.png",
     alt: "Bootsector program illustration",
@@ -52,6 +59,7 @@ export const projects = [
   },
   {
     title: "Robot neuroevolution",
+    date: "2018",
     href: "https://github.com/nmisyats/Robot-Neuroevolution",
     image: "/imgs/robot_evolution_training.png",
     alt: "Robots learning through evolution",
