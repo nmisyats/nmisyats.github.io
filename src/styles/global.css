@@ -564,9 +564,14 @@ nav i
     margin-bottom: 0;
 }
 
-.pub-img
+.pub-img-link
 {
     flex: 0 0 auto;
+    line-height: 0;
+}
+
+.pub-img
+{
     width: 160px;
     height: 110px;
     object-fit: contain;
@@ -590,10 +595,15 @@ nav i
         gap: 0.5em;
     }
 
-    .pub-img
+    .pub-img-link
     {
         width: 100%;
         max-width: 240px;
+    }
+
+    .pub-img
+    {
+        width: 100%;
         height: auto;
     }
 }

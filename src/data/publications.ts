@@ -64,7 +64,7 @@ export const publications = [
         icon: "fa-solid fa-file-pdf",
       },
       {
-        label: "GitHub",
+        label: "Code",
         href: "https://github.com/nmisyats/aurora-cnf",
         icon: "fa-brands fa-github",
       },
@@ -111,7 +111,7 @@ export const publications = [
     alt: "3D reconstruction of the electron density of an aurora",
     links: [
       {
-        label: "GitHub",
+        label: "Code",
         href: "https://github.com/nmisyats/aurora",
         icon: "fa-brands fa-github",
       },
@@ -141,7 +141,7 @@ export const publications = [
         icon: "fa-solid fa-file-pdf",
       },
       {
-        label: "GitHub",
+        label: "Code",
         href: "https://github.com/ntnu-arl/PX4-CBF",
         icon: "fa-brands fa-github",
       },

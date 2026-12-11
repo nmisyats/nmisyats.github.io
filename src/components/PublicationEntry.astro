@@ -4,28 +4,34 @@ import Icon from "./Icon.astro";
 
 const { publication } = Astro.props;
 
-// The title links to the paper itself: the PDF if available, otherwise the DOI.
-const paperLink =
-  publication.links.find((link) => link.label === "PDF") ??
-  publication.links.find((link) => link.label === "DOI");
+// The title links to the paper's abstract page: on arXiv when the PDF is an
+// arXiv one, otherwise the DOI landing page, otherwise the PDF itself.
+const pdf = publication.links.find((link) => link.label === "PDF");
+const doi = publication.links.find((link) => link.label === "DOI");
+const arxivId = pdf?.href.match(/^https:\/\/arxiv\.org\/pdf\/([^?#]+)$/)?.[1];
+const titleHref = arxivId ? `https://arxiv.org/abs/${arxivId}` : (doi ?? pdf)?.href;
 ---
 
 <div class="publication-entry">
   {
     publication.image && (
-      <Image
-        class="pub-img"
-        src={publication.image}
-        alt={publication.alt}
-        width={480}
-        loading="lazy"
-      />
+      // Same target as the title. Hidden from keyboards and screen readers,
+      // which already get the title link.
+      <a class="pub-img-link" href={titleHref} tabindex="-1" aria-hidden="true">
+        <Image
+          class="pub-img"
+          src={publication.image}
+          alt={publication.alt}
+          width={480}
+          loading="lazy"
+        />
+      </a>
     )
   }
   <div class="pub-content">
     <p>
       <span class="pub-title">
-        {paperLink ? <a href={paperLink.href}>{publication.title}</a> : publication.title}
+        {titleHref ? <a href={titleHref}>{publication.title}</a> : publication.title}
       </span><br />
       <span class="pub-authors">
         {
