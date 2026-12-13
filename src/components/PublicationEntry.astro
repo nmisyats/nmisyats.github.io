@@ -35,21 +35,26 @@ const titleHref = arxivId ? `https://arxiv.org/abs/${arxivId}` : (doi ?? pdf)?.h
       </span><br />
       <span class="pub-authors">
         {
-          publication.authors.map((author) => (
-            <span class:list={{ "pub-me-author": author.isMe }}>{author.name}</span>
+          publication.authors.map((author, i) => (
+            <>
+              {i > 0 && ", "}
+              {author.isMe ? <span class="pub-me-author">{author.name}</span> : author.name}
+            </>
           ))
         }
-      </span><br />
+      </span>
+    </p>
+    <div class="pub-footer">
       <span class="pub-conf">{publication.conference}</span>
-    </p>
-    <p class="pub-links">
-      {
-        publication.links.map((link) => (
-          <a href={link.href}>
-            <Icon name={link.icon} /> {link.label}
-          </a>
-        ))
-      }
-    </p>
+      <div class="pub-links">
+        {
+          publication.links.map((link) => (
+            <a href={link.href}>
+              <Icon name={link.icon} /> {link.label}
+            </a>
+          ))
+        }
+      </div>
+    </div>
   </div>
 </div>

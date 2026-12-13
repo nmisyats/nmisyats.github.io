@@ -7,6 +7,7 @@
     --content-max-width: 750px;
     --links-rest-color: rgb(225, 250, 242);
     --links-hover-color: rgb(140, 216, 191);
+    --links-outline-color: rgb(80, 155, 137);
     --links-text-color: rgb(44, 109, 109);
     --links-text-visited-color: rgb(104, 62, 85);
 }
@@ -250,6 +251,7 @@ address
 
 .cv-link, .pub-links a
 {
+    border: 1px solid var(--links-outline-color);
     transition-property: background-color;
     transition-duration: 0.1s;
 }
@@ -579,6 +581,7 @@ nav i
 
 .pub-content
 {
+    flex: 1 1 auto;
     min-width: 0;
 }
 
@@ -606,6 +609,11 @@ nav i
         width: 100%;
         height: auto;
     }
+
+    .pub-content
+    {
+        align-self: stretch;
+    }
 }
 
 .pub-title
@@ -628,12 +636,6 @@ nav i
     color: var(--gray-text-color);
 }
 
-.pub-authors span:not(:last-child)::after
-{
-    content: ", ";
-    font-weight: normal;
-}
-
 .pub-me-author
 {
     font-weight: bold;
@@ -644,12 +646,23 @@ nav i
     font-style: italic;
 }
 
+/* Conference on the left, links on the right */
+.pub-footer
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.3em 1em;
+    margin-top: 0.4em;
+}
+
+/* The auto margin keeps the links on the right, even when they wrap to their own line */
 .pub-links
 {
     display: flex;
     flex-wrap: wrap;
     gap: 0.3em;
-    margin-top: 0.4em;
+    margin-left: auto;
 }
 
 .pub-links a:link
