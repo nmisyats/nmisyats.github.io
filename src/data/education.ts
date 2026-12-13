@@ -11,7 +11,7 @@ export const education = [
   },
   {
     date: "2020-2022",
-    degree: "Classe préparatoire aux Grandes Écoles MPSI - MP*",
+    degree: "Classe préparatoire aux Grandes Écoles (MP)",
     school: "Lycée Carnot - Dijon",
   },
 ];

@@ -54,7 +54,7 @@ export const publications = [
       { name: "Yoshimasa Tanaka" },
       { name: "Satoshi Ikehata" },
     ],
-    conference: "To appear at ML4PS Workshop 2026",
+    conference: "ML4PS Workshop 2026",
     image: ml4ps,
     alt: "Auroral electron energy spectra by magnetic latitude, data compared with flow samples",
     links: [
